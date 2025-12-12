@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/lenhon/Downloads/mlops_project/mlruns/525475631410883061/18905e441e61488b961b2a09b02db75e/artifacts
+end_time: 1765288331380
+entry_point_name: ''
+experiment_id: '525475631410883061'
+lifecycle_stage: active
+run_id: 18905e441e61488b961b2a09b02db75e
+run_name: sneaky-mare-886
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765288328194
+status: 3
+tags: []
+user_id: lenhon

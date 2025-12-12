@@ -1,0 +1,10 @@
+artifact_location: file:///Users/lenhon/Downloads/mlops_project/mlruns/525475631410883061/models/m-a26ca1851e544b5a8043472f2c3ea444/artifacts
+creation_timestamp: 1765288328407
+experiment_id: '525475631410883061'
+last_updated_timestamp: 1765288331376
+model_id: m-a26ca1851e544b5a8043472f2c3ea444
+model_type: null
+name: model
+source_run_id: 18905e441e61488b961b2a09b02db75e
+status: 2
+status_message: null

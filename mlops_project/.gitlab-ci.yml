@@ -1,0 +1,27 @@
+image: docker:latest
+
+services:
+  - docker:dind
+
+variables:
+  DOCKER_REGISTRY: docker.io
+  DOCKER_IMAGE: $DOCKER_USERNAME/mlops_app
+
+stages:
+  - build
+  - push
+
+build-image:
+  stage: build
+  script:
+    - docker build -t $DOCKER_IMAGE:latest .
+  only:
+    - main
+
+push-image:
+  stage: push
+  script:
+    - echo "$DOCKER_PASSWORD" | docker login -u "$DOCKER_USERNAME" --password-stdin
+    - docker push $DOCKER_IMAGE:latest
+  only:
+    - main

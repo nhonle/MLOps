@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/lenhon/Downloads/mlops_project/mlruns/525475631410883061/d57ce0bcb99c421b96929663b0e6c353/artifacts
+end_time: 1765288117334
+entry_point_name: ''
+experiment_id: '525475631410883061'
+lifecycle_stage: active
+run_id: d57ce0bcb99c421b96929663b0e6c353
+run_name: sassy-seal-215
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765288107388
+status: 3
+tags: []
+user_id: lenhon

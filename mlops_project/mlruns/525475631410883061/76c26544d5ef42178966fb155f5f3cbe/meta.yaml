@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/lenhon/Downloads/mlops_project/mlruns/525475631410883061/76c26544d5ef42178966fb155f5f3cbe/artifacts
+end_time: 1765288356611
+entry_point_name: ''
+experiment_id: '525475631410883061'
+lifecycle_stage: active
+run_id: 76c26544d5ef42178966fb155f5f3cbe
+run_name: fun-calf-627
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765288352203
+status: 3
+tags: []
+user_id: lenhon
